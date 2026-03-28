@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/icon.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <header>
+    <div class="navbar">
+    <div class="hamburger" onclick="myFunction(this)">
+        <div class="bar1"></div>
+        <div class="bar2"></div>
+        <div class="bar3"></div>
+    </div>
+    <div class="right-nav">
+        <div class="planuri"><a href="planuri.html">Contact</a></div>
+        <div class="functii"><a href="functii.html">Functii</a></div>
+        <div class="contact"><a href="faq.html">FAQ</a></div>
+        <div class="despre"><a href="product.html">Despre</a></div>
+    </div>
+    <div class="left-nav">
+        <div class="switch">
+            <button onclick="myFunction2()" >DARK MODE</button>
+        </div>
+    </div>
+    </div>
+        </div>
+    </header>
+
+    
+
+    <main>
+        <div class="container1">
+            <div class="titlu">
+                EdTech
+                <img id="icon" src="images/abs.png" alt="icon">
+            </div>
+          <div class="subtitlu">
+        Educația ta conteaza
+          </div>
+        </div>
+    </main>
+    <footer>
+    <div id="chat-widget" class="hidden">
+    <div id="chat-messages" aria-live="polite"></div>
+    <div id="typing-indicator" class="hidden">Asistentul scrie...</div>
+    <input type="text" id="chat-input" maxlength="400" placeholder="Pune o întrebare...">
+    <button id="send-btn">Trimite</button>
+    </div>
+<button id="toggle-chat-btn">💬</button>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

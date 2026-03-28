@@ -1,0 +1,245 @@
+* {
+  scroll-behavior: smooth;
+  padding-top: 90px;
+  font-family: "Josefin Sans", "Lobster Two";
+  margin: 0 0 0 0;
+  padding: 0 0 0 0;
+  overflow-x: hidden;
+}
+
+i {
+    display: inline;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 90px;
+  background-color: #445777;
+  display: flex;
+  flex-direction: row;
+
+  justify-content: space-between;
+  z-index: 100;
+}
+
+.logo {
+  
+  position: relative;
+  height: 80px;
+}
+
+.right-nav {
+  padding-left: 800px;
+  color: white;
+  font-weight: bold;
+  flex: 1fr;
+  max-width: 600px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: end;
+}
+
+.planuri a, .functii a, .contact a, .despre a {
+    
+    text-decoration: none;
+    color: #fff;
+    width: 200px;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+.planuri, .functii, .contact, .despre {
+    align-items: baseline;
+    width: 150px;
+    padding: 20px 10px;
+    border-style: none;
+    transition: 2s;
+}
+
+.planuri:hover , .functii:hover, .contact:hover, .despre:hover {
+    cursor: pointer;
+    align-items: baseline;
+    width: 150px;
+    background-color: #050a30;
+    padding: 20px 10px;
+    border-style: none;
+    border-radius: 40px;
+}
+
+
+button {
+  margin-top: 20px;
+  margin-left: 20px;
+  width: 100px;
+  height: 50px;
+  background-color: transparent;
+  color: #fcc8c8;
+  border-style: solid;
+  border-color: #f6b5b5;
+  border-width: 1px;
+  border-radius: 25px;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+
+.planuri, .functii, .contact, .despre, .switch:hover {
+    cursor: pointer;
+}
+
+.left-nav {
+  color: white;
+  font-weight: bold;
+  flex: 300px;
+  align-items: center;
+  justify-content: end;
+  padding-left: 20px;
+}
+
+
+/* HOME */
+
+.container1 {
+  background-image: url("images/bg.png");
+  background-attachment: scroll;
+  background-size: cover;
+  padding-top: -500px;
+  height: 750px;
+  justify-content: left;
+}
+
+.titlu {
+  font-family: 'Lobster Two';
+  z-index: 1;
+  padding: 200px 0 0 150px;
+  color: rgb(0, 0, 0);
+  font-size: 50px;
+  font-weight: 800;
+  font-weight: bold;
+  text-align: left;
+}
+
+#icon {
+    position: absolute;
+    z-index: 40;
+    height: 50px;
+    margin-left: 10px;
+}
+
+.subtitlu {
+  z-index: 1;
+  padding: 0 0 0 150px;
+  color: rgb(0, 0, 0);
+  font-size: 30px;
+  font-weight: bold;
+  text-align: left;
+}
+
+
+
+
+
+@media (max-width: 795px) {
+    
+    .hamburger {
+    margin: 25px 20px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+
+.bar1, .bar2, .bar3 {
+  width: 35px;
+  height: 5px;
+  background-color: #ffffff;
+  margin: 6px 0;
+  transition: 0.4s;
+}
+
+
+
+
+.change .bar1 {
+  transform: translate(0, 11px) rotate(-45deg);
+}
+
+.change .bar2 {opacity: 0;}
+
+.change .bar3 {
+  transform: translate(0, -11px) rotate(45deg);
+}
+}
+
+/* Switch */
+label {
+    --height:100px;
+
+    width: 200px;
+    height: var(--height);
+    border-radius: 100vw;
+    background-color: #d5d5d5;
+
+    position: relative;
+    transition: all 0.3s;
+}
+
+
+label::before {
+    position: absolute;
+    content: '';
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: calc((var(--height) - 80px) / 2);
+    background-color:#d66;
+    transition: inherit;
+}
+
+label::after {
+    position: absolute;
+    content: '';
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: calc((var(--height) - 50px) / 2);
+    background-color: #fff;
+    transition: inherit;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .animation-element {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .dark-mode {
+        :root {
+        --text-color: #f0f0f0;
+        --shadow-color: rgba(0,0,0,0)
+             }
+    background-image: url(images/bg-dark.png);
+    }
+}
+
+
+footer {
+  border-radius: 20px;
+  padding: 30px 30px;
+  background-color: #f0f0f0;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
